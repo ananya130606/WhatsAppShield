@@ -1,0 +1,52 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+venv/
+.venv/
+env/
+ENV/
+
+# Python environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Android / Gradle
+.gradle/
+**/build/
+**/local.properties
+**/.externalNativeBuild/
+**/.cxx/
+captures/
+
+# Android generated binaries
+*.apk
+*.aab
+*.keystore
+*.jks
+*.hprof
+
+# Machine learning datasets and temporary files
+ai-engine/dataset/
+ai-engine/models/backups/
+*.log
+
+# Project-generated files
+project-structure.txt
+
+# Local secrets and deployment files
+*.pem
+*.p12
+*.mobileprovision
+*.secrets.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
